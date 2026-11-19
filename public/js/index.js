@@ -17,6 +17,7 @@ import { TaskModel } from "./classes/models/agenda/TaskModel.js";
 import { DateModel } from "./classes/models/agenda/DateModel.js";
 import { TaskServices } from "./classes/services/TaskServices.js";
 import { ModalView } from "./classes/views/ModalView.js";
+import { initCoffre } from "./init/initCoffre.js";
 
 const seoManager = new SEOManager();
 
@@ -38,11 +39,12 @@ const routes = {
     home: initHome(seoManager, {
         goToAgendaDate: (dateSelected) => {
             agendaCtrl.show(dateSelected);
-        }
+        },
     }),
     auth: initAuth(seoManager),
     agenda: agendaCtrl,
     profil: initProfil(seoManager),
+    coffre: initCoffre(seoManager),
 };
 
 const navHighLighter = new NavHighLighter();
