@@ -1,1 +1,1 @@
-export const HOST = `https://agenda-perso.skysleep.fr`;
+export const HOST = `https://agenda.bulbizarre.fr`;
